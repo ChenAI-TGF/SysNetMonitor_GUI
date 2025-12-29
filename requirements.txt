@@ -1,0 +1,32 @@
+# Requirements.txt - 进程网络监控与分析工具依赖库
+# 说明：以下为该Python工具运行所需的第三方库，内置库（tkinter、threading等）无需额外安装
+# 安装命令：pip install -r Requirements.txt
+# 适用Python版本：3.7+（推荐3.8及以上，保证库兼容性）
+
+# 1. 进程与系统资源监控核心库
+psutil>=5.9.0
+# 功能：获取进程信息、CPU/内存/磁盘使用率、网络IO统计、网络连接详情等
+
+# 2. tkinter界面美化库
+ttkbootstrap>=1.10.0
+# 功能：美化tkinter默认界面，提供暗色主题（darkly）、仪表盘、标签页等高级控件
+
+# 3. HTTP网络请求库
+requests>=2.28.0
+# 功能：调用ipinfo.io API获取公网IP、运营商、ASN等网络环境信息
+
+# 4. 数据可视化核心库
+matplotlib>=3.5.0
+# 功能：绘制带宽趋势图、流量分布饼图、每小时流量柱状图，支持嵌入tkinter界面及动画更新
+
+# 5. 数值计算库
+numpy>=1.21.0
+# 功能：数据清洗、柱状图x轴生成、数值异常处理（NaN/Inf过滤）等
+
+# 6. 网络接口信息获取库
+netifaces>=0.11.0
+# 功能：获取网卡IP、子网掩码、网关地址、DNS服务器信息等
+
+# 7. 网速测试库（注意：安装包名为speedtest-cli，导入时为speedtest）
+speedtest-cli>=2.1.3
+# 功能：执行网速测试（下载/上传速度、网络延迟）、筛选最佳测试服务器
